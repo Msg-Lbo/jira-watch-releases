@@ -1,0 +1,6 @@
+{
+  "version": "0.1.0",
+  "notes": "Windows portable build from private Msg-Lbo/jira-watch.",
+  "download_url": "https://github.com/Msg-Lbo/jira-watch-releases/releases/download/v0.1.0/jira-watch.exe",
+  "checksum_url": "https://github.com/Msg-Lbo/jira-watch-releases/releases/download/v0.1.0/jira-watch.exe.sha256"
+}
